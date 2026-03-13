@@ -1,0 +1,1 @@
+"""SentimentSphere application package."""
